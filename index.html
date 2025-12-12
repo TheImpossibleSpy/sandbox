@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Sandbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="toolbar">
+        <div class="tool-group">
+            <button class="tool selected" data-element="1">Sand</button>
+            <button class="tool" data-element="2">Water</button>
+            <button class="tool" data-element="3">Wall</button>
+            <button class="tool" data-element="0">Eraser</button>
+        </div>
+        <div class="info">
+            Left Click: Draw | Right Click: Erase
+        </div>
+    </div>
+    <div id="canvas-container">
+        <canvas id="sandbox"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
